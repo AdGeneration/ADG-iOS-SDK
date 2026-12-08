@@ -19,7 +19,7 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "ADG",
-            url: "https://github.com/AdGeneration/ADG-iOS-SDK/releases/download/2.44.0/ADG.xcframework.zip",
-            checksum: "439b6aa81b584621846cf4cf5507d5ca3675c4289f98b87cf8f5fccc388f0af9"),
+            url: "https://github.com/AdGeneration/ADG-iOS-SDK/releases/download/6.0.0/ADG.xcframework.zip",
+            checksum: "0720cc68d5bddcd84d2742c59191d71ac530fc734b079e60e2353642709edeab"),
     ]
 )
