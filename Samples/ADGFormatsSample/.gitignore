@@ -1,0 +1,5 @@
+# Xcode
+xcuserdata/
+
+# Swift Package Manager: 依存はプロジェクトに設定した版の範囲で毎回解決する（古い版に固定しないため commit しない）
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
