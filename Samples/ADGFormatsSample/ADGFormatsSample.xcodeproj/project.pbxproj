@@ -1,0 +1,471 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02DF30D6008CD6A71B46BDDB /* AdPlacement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140D34FEDADA651E4D947E19 /* AdPlacement.swift */; };
+		32D4FB0DBC84D6AC023E22FB /* ADGUnityAdsAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = D896F6DA22BB97950A7BB1BF /* ADGUnityAdsAdapter */; };
+		4149FB4F45014BB310D50E2E /* ADGAppLovinAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = CA3D1D4A1A4580FE0AF280EB /* ADGAppLovinAdapter */; };
+		41FD58A5ACD755934DCC130C /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AAC416B29A779A40B9EA0F8 /* SceneDelegate.swift */; };
+		6637627C2C194C5D0A0E08A8 /* ADGMaioAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 5F03A0396A5DBF1A827A1197 /* ADGMaioAdapter */; };
+		6C74F224486FF25188CAC5A6 /* AppOpenAdManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C164448AFA481AB5223426EA /* AppOpenAdManager.swift */; };
+		70109EA8FFDEDD4421757782 /* ADGLINEAdsAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 2A3364793660F7F80EE876EB /* ADGLINEAdsAdapter */; };
+		8287A19635EF12DF812082A1 /* BannerAdViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F3A7456F0D6FA6A88C7C92 /* BannerAdViewController.swift */; };
+		82D23B4A0F4C46EE40EBEA0C /* ADGPangleAdapter in Frameworks */ = {isa = PBXBuildFile; productRef = 1FDC3D40A5023D55E0EF85D1 /* ADGPangleAdapter */; };
+		A16B96124BDB97B7BCB6E20A /* MenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA090DE9C88AA73A354E50F5 /* MenuViewController.swift */; };
+		C2287A842B061FBF183DDAC0 /* NativeAdViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62B48839F0EDB79273ED4122 /* NativeAdViewController.swift */; };
+		D8620BE0C835A3DCCABD69CE /* RewardedAdViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED4B37ECFD2DE267217D049 /* RewardedAdViewController.swift */; };
+		DC95D08B93E43E112BA722D0 /* EventLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86422A8A064D4C54786B473E /* EventLogView.swift */; };
+		E09BB845E1017C8CE924936A /* ADG in Frameworks */ = {isa = PBXBuildFile; productRef = B0A85E066DABD339F85388C7 /* ADG */; };
+		F9D3AA037DEE98C05D02AD7B /* AppOpenAdViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B3D88F6ACC7E9458F5A301E /* AppOpenAdViewController.swift */; };
+		FE962516554D21F4F51C9211 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FCB8D368496CEAF87FC832C /* AppDelegate.swift */; };
+		4362ED4ED296E8616FBD808E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 85A4B81A28C522109D307D28 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B3D88F6ACC7E9458F5A301E /* AppOpenAdViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppOpenAdViewController.swift; sourceTree = "<group>"; };
+		0FCB8D368496CEAF87FC832C /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		140D34FEDADA651E4D947E19 /* AdPlacement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AdPlacement.swift; sourceTree = "<group>"; };
+		280BB477E0C19B0DB0FA7937 /* ADGFormatsSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ADGFormatsSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AAC416B29A779A40B9EA0F8 /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		62B48839F0EDB79273ED4122 /* NativeAdViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NativeAdViewController.swift; sourceTree = "<group>"; };
+		86422A8A064D4C54786B473E /* EventLogView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EventLogView.swift; sourceTree = "<group>"; };
+		AA090DE9C88AA73A354E50F5 /* MenuViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MenuViewController.swift; sourceTree = "<group>"; };
+		B39651D98EFE362C2D7723A4 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B3F3A7456F0D6FA6A88C7C92 /* BannerAdViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BannerAdViewController.swift; sourceTree = "<group>"; };
+		BED4B37ECFD2DE267217D049 /* RewardedAdViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RewardedAdViewController.swift; sourceTree = "<group>"; };
+		C164448AFA481AB5223426EA /* AppOpenAdManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppOpenAdManager.swift; sourceTree = "<group>"; };
+		85A4B81A28C522109D307D28 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1FF6D9EE99DE4331B902396 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E09BB845E1017C8CE924936A /* ADG in Frameworks */,
+				4149FB4F45014BB310D50E2E /* ADGAppLovinAdapter in Frameworks */,
+				70109EA8FFDEDD4421757782 /* ADGLINEAdsAdapter in Frameworks */,
+				6637627C2C194C5D0A0E08A8 /* ADGMaioAdapter in Frameworks */,
+				82D23B4A0F4C46EE40EBEA0C /* ADGPangleAdapter in Frameworks */,
+				32D4FB0DBC84D6AC023E22FB /* ADGUnityAdsAdapter in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		068A97C7CD4B2A8DB8B436A3 = {
+			isa = PBXGroup;
+			children = (
+				D45A979145A90802F4352C6D /* Products */,
+				5C14759D1249E3D517FB8C9D /* ADGFormatsSample */,
+			);
+			sourceTree = "<group>";
+		};
+		5C14759D1249E3D517FB8C9D /* ADGFormatsSample */ = {
+			isa = PBXGroup;
+			children = (
+				0FCB8D368496CEAF87FC832C /* AppDelegate.swift */,
+				4AAC416B29A779A40B9EA0F8 /* SceneDelegate.swift */,
+				140D34FEDADA651E4D947E19 /* AdPlacement.swift */,
+				86422A8A064D4C54786B473E /* EventLogView.swift */,
+				AA090DE9C88AA73A354E50F5 /* MenuViewController.swift */,
+				B3F3A7456F0D6FA6A88C7C92 /* BannerAdViewController.swift */,
+				62B48839F0EDB79273ED4122 /* NativeAdViewController.swift */,
+				BED4B37ECFD2DE267217D049 /* RewardedAdViewController.swift */,
+				C164448AFA481AB5223426EA /* AppOpenAdManager.swift */,
+				0B3D88F6ACC7E9458F5A301E /* AppOpenAdViewController.swift */,
+				85A4B81A28C522109D307D28 /* Assets.xcassets */,
+				B39651D98EFE362C2D7723A4 /* Info.plist */,
+			);
+			name = ADGFormatsSample;
+			path = ADGFormatsSample;
+			sourceTree = "<group>";
+		};
+		D45A979145A90802F4352C6D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				280BB477E0C19B0DB0FA7937 /* ADGFormatsSample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B2E79032972E549164F8FD81 /* ADGFormatsSample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBBF15837F2B85C2CA767347 /* Build configuration list for PBXNativeTarget "ADGFormatsSample" */;
+			buildPhases = (
+				6F17993298F700462D61C1A0 /* Sources */,
+				B1FF6D9EE99DE4331B902396 /* Frameworks */,
+				76B3DCF8D78A5F73645C1CE5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ADGFormatsSample;
+			packageProductDependencies = (
+				B0A85E066DABD339F85388C7 /* ADG */,
+				CA3D1D4A1A4580FE0AF280EB /* ADGAppLovinAdapter */,
+				2A3364793660F7F80EE876EB /* ADGLINEAdsAdapter */,
+				5F03A0396A5DBF1A827A1197 /* ADGMaioAdapter */,
+				1FDC3D40A5023D55E0EF85D1 /* ADGPangleAdapter */,
+				D896F6DA22BB97950A7BB1BF /* ADGUnityAdsAdapter */,
+			);
+			productName = ADGFormatsSample;
+			productReference = 280BB477E0C19B0DB0FA7937 /* ADGFormatsSample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6443E112736676A211F48B81 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = D0EE3D4B4008E64B4C10D7CA /* Build configuration list for PBXProject "ADGFormatsSample" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 068A97C7CD4B2A8DB8B436A3;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				8C865F5CBCDDF867D3E0ED44 /* XCRemoteSwiftPackageReference "ADG-iOS-SDK" */,
+				293C74729885E7112D29812F /* XCRemoteSwiftPackageReference "ADG-AppLovin-iOS-Adapter" */,
+				B597D1CDE6B218B09F4C27DC /* XCRemoteSwiftPackageReference "ADG-LINEAds-iOS-Adapter" */,
+				C861B5A48DAB8EA2F1719B2A /* XCRemoteSwiftPackageReference "ADG-Maio-iOS-Adapter" */,
+				381203FC4CAA26790ACD5AD3 /* XCRemoteSwiftPackageReference "ADG-Pangle-iOS-Adapter" */,
+				7748DA226EA14B059B6BAE43 /* XCRemoteSwiftPackageReference "ADG-UnityAds-iOS-Adapter" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D45A979145A90802F4352C6D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B2E79032972E549164F8FD81 /* ADGFormatsSample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		76B3DCF8D78A5F73645C1CE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4362ED4ED296E8616FBD808E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6F17993298F700462D61C1A0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE962516554D21F4F51C9211 /* AppDelegate.swift in Sources */,
+				41FD58A5ACD755934DCC130C /* SceneDelegate.swift in Sources */,
+				02DF30D6008CD6A71B46BDDB /* AdPlacement.swift in Sources */,
+				DC95D08B93E43E112BA722D0 /* EventLogView.swift in Sources */,
+				A16B96124BDB97B7BCB6E20A /* MenuViewController.swift in Sources */,
+				8287A19635EF12DF812082A1 /* BannerAdViewController.swift in Sources */,
+				C2287A842B061FBF183DDAC0 /* NativeAdViewController.swift in Sources */,
+				D8620BE0C835A3DCCABD69CE /* RewardedAdViewController.swift in Sources */,
+				6C74F224486FF25188CAC5A6 /* AppOpenAdManager.swift in Sources */,
+				F9D3AA037DEE98C05D02AD7B /* AppOpenAdViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		76B4C6E540A59BB0EA6436BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		87CD014FC9E4E6C4E19BE0B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ADGFormatsSample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.supership.ADGFormatsSample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1B1E20943E1AF07518B33EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ADGFormatsSample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.supership.ADGFormatsSample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E5F2F6F276864D7C70E744A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D0EE3D4B4008E64B4C10D7CA /* Build configuration list for PBXProject "ADGFormatsSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5F2F6F276864D7C70E744A3 /* Debug */,
+				76B4C6E540A59BB0EA6436BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DBBF15837F2B85C2CA767347 /* Build configuration list for PBXNativeTarget "ADGFormatsSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B1E20943E1AF07518B33EB /* Release */,
+				87CD014FC9E4E6C4E19BE0B5 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		293C74729885E7112D29812F /* XCRemoteSwiftPackageReference "ADG-AppLovin-iOS-Adapter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AdGeneration/ADG-AppLovin-iOS-Adapter.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.7.100;
+			};
+		};
+		381203FC4CAA26790ACD5AD3 /* XCRemoteSwiftPackageReference "ADG-Pangle-iOS-Adapter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AdGeneration/ADG-Pangle-iOS-Adapter.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.4.900;
+			};
+		};
+		7748DA226EA14B059B6BAE43 /* XCRemoteSwiftPackageReference "ADG-UnityAds-iOS-Adapter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AdGeneration/ADG-UnityAds-iOS-Adapter.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.22.0;
+			};
+		};
+		8C865F5CBCDDF867D3E0ED44 /* XCRemoteSwiftPackageReference "ADG-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AdGeneration/ADG-iOS-SDK.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+		B597D1CDE6B218B09F4C27DC /* XCRemoteSwiftPackageReference "ADG-LINEAds-iOS-Adapter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AdGeneration/ADG-LINEAds-iOS-Adapter.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.200;
+			};
+		};
+		C861B5A48DAB8EA2F1719B2A /* XCRemoteSwiftPackageReference "ADG-Maio-iOS-Adapter" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AdGeneration/ADG-Maio-iOS-Adapter.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.2.300;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1FDC3D40A5023D55E0EF85D1 /* ADGPangleAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 381203FC4CAA26790ACD5AD3 /* XCRemoteSwiftPackageReference "ADG-Pangle-iOS-Adapter" */;
+			productName = ADGPangleAdapter;
+		};
+		2A3364793660F7F80EE876EB /* ADGLINEAdsAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B597D1CDE6B218B09F4C27DC /* XCRemoteSwiftPackageReference "ADG-LINEAds-iOS-Adapter" */;
+			productName = ADGLINEAdsAdapter;
+		};
+		5F03A0396A5DBF1A827A1197 /* ADGMaioAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C861B5A48DAB8EA2F1719B2A /* XCRemoteSwiftPackageReference "ADG-Maio-iOS-Adapter" */;
+			productName = ADGMaioAdapter;
+		};
+		B0A85E066DABD339F85388C7 /* ADG */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8C865F5CBCDDF867D3E0ED44 /* XCRemoteSwiftPackageReference "ADG-iOS-SDK" */;
+			productName = ADG;
+		};
+		CA3D1D4A1A4580FE0AF280EB /* ADGAppLovinAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 293C74729885E7112D29812F /* XCRemoteSwiftPackageReference "ADG-AppLovin-iOS-Adapter" */;
+			productName = ADGAppLovinAdapter;
+		};
+		D896F6DA22BB97950A7BB1BF /* ADGUnityAdsAdapter */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7748DA226EA14B059B6BAE43 /* XCRemoteSwiftPackageReference "ADG-UnityAds-iOS-Adapter" */;
+			productName = ADGUnityAdsAdapter;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6443E112736676A211F48B81 /* Project object */;
+}
